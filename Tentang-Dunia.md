@@ -32,3 +32,15 @@ Pada tahun 2020, ketika saya sangat terpuruk, saya terselamatkan oleh teman-tema
 
 ***belum beres nulisnya, dilanjut nanti
 
+
+## Krisis Identitas
+
+Krisis Identitas
+
+Pada masa remaja dan dewasa muda, kita sering terfokus pada pencapaian yang telah kita raih. Tanpa sadar, kita telah melalui banyak keberhasilan, tapi lama-kelamaan rasa perkembangan diri kita mulai menurun. Hingga suatu saat kita benar-benar tidak merasa lagi ada perubahan, dan itulah saat yang membuat kita meragukan diri sendiri.
+
+Ungkapan *"hari ini harus lebih baik dari hari kemarin"* mungkin salah satu penyebab kita merasakan krisis identitas. Kita menginginkan sesuatu yang lebih baik terjadi dalam hidup kita setiap harinya, tanpa tahu seberapa besar atau ukuran perubahan tersebut. Kita bahkan merasa tidak puas jika hari ini masih sama dengan hari kemarin. Kita terlalu tidak sabar dan serakah terhadap pencapaian.
+
+Ungkapan *"hari ini harus lebih baik dari hari kemarin"* menjadi toxic jika kita tidak tahu apa yang lebih baik itu. Misalnya, kita merasa tidak produktif jika hanya membaca paper atau buku tanpa menemukan jawaban atas masalah yang kita hadapi. Padahal, meskipun tidak memberikan jawaban, dengan membaca kita setidaknya mendapat informasi baru apapun itu.
+
+Kita merasa tidak berharga karena tidak bisa menyelesaikan masalah yang kita hadapi, dan kita tenggelam dalam keputusasaan. Kita tidak bisa memikirkan hal lain selain masalah tersebut, bahkan kita mulai lupa akan keberadaan diri kita sendiri. Kita merasa identitas kita tergantung pada jawaban atas masalah yang kita hadapi, dan merasa society peduli jika kita berhasil melewati masalah tersebut. Padahal, identitas kita adalah kita sendiri, tidak peduli apakah kita berhasil atau gagal, kita tetap ada di dunia ini. Bahkan society tidak selalu peduli dengan keberhasilan atau kegagalan kita.
